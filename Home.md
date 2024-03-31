@@ -1,5 +1,5 @@
 Welcome to the LineSensor wiki!
-
+![Line sensor boards](https://github.com/pmacdougal/LineSensor/blob/main/WIN_20240331_16_40_53_Pro.jpg)
 
 
 # BOM
