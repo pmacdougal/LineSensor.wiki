@@ -21,3 +21,9 @@ QRD1114 sensor
  - current limiting resistor for the LED
   
  - use the 330 for 5v processors and use the 220 for 3v3 processors
+
+3 pin header 0.1 spacing
+
+ - https://www.sparkfun.com/products/116
+
+
